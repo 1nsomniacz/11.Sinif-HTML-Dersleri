@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <select name="iller" id="" size="1">
+        <option value="54">Sakarya</option>
+        <option value="06">Adana</option>
+        <option value="34">İstanbul</option>
+    </select><br><br><br><br>
+
+    <select name="ayar" id="" multiple>
+        <option value="1">Ocak</option>
+        <option value="2">Şubat</option>
+        <option value="3">Mart</option>
+        <option value="4">Nisan</option>
+        <option value="5">Mayıs</option>
+        <option value="6">Haziran</option>
+    </select><br><br><br><br>
+            <select name="riskharitasi" id="" multiple>
+                <option value="none">Hiçbiri</option>
+                    <optgroup label="Kırmızı">
+                        <option value="k1">Sakarya</option>
+                        <option value="k2">Konya</option>
+                        <option value="k3">Bolu</option>
+                    </optgroup>
+                <optgroup label="Sarı">
+                    <option value="s1">Eskişehir</option>
+                    <option value="s2">Kırşehir</option>
+                    <option value="s3">Yozgat</option>
+                </optgroup>
+                <optgroup label="Yeşil">
+                    <option value="y1">Artvin</option>
+                    <option value="y2">Çanakkale</option>
+                    <option value="y3">Kütahya</option>
+                </optgroup>
+                <optgroup label="Mavi">
+                    <option value="m1">Uşak</option>
+                    <option value="m2">Batman</option>
+                    <option value="m3">Ağrı</option>
+                </optgroup>
+            </select>
+
+
+            <form action="">
+                <fieldset>
+                    <legend>Üyelik Bilgileri</legend>
+                    <label for="">Ad Soyad: </label>
+                    <input type="text" name="ePosta" required="required"><br><br>
+                    <label for="">Doğum Tarihi: </label>
+                    <input type="date" name="dogum" required="required"><br><br>
+                    <input type="submit" name="submit" id="" value="submit">
+                    <input type="text" name="reset" id="" value="reset">    
+                </fieldset>
+            </form>
+
+            <form action="">
+                <fieldset>
+                    <legend>Yorum Gönder</legend>
+                    <label for="">e-Posta: </label>
+                    <input type="text" tabindex="1">
+                    <label for="">Yorum:</label>
+                    <textarea name="yorum" id="" rows="3" cols="20" tabindex="2"></textarea><br><br>
+                    <input type="submit" value="submit" name="submit">
+                    <input type="reset" name="reset" id="" value="reset">
+                </fieldset>
+            </form>
+
+            <div>
+                <p><strong>Aldıkları Puanlar: </strong></p>
+                <p><label for="bulent">Bülent</label></p>
+                <meter id="bulent" min="0" low="40" high="90" max="100" value="55">50</meter>
+                <p><label for="jane">Jane</label></p>
+                <meter id="jane" min="0" low="40" high="90" max="100" value="80">75</meter>
+                <p><label for="Bro">Bro</label></p>
+                <meter id="Bro" min="0" low="40" high="90" max="100" value="100">100</meter>
+            </div>
+
+            <div>
+                <p><strong>Tamamlama: </strong></p>
+                <p><label for="bulent">Bülent</label></p>
+                <progress id="bulent"  max="100" value="55"></progress >
+                <p><label for="jane">Jane</label></p>
+                <progress  id="jane" " max="100" value="80"></progress >
+                <p><label for="Bro">Bro</label></p>
+                <progress  id="Bro" min="0"  max="100" value="100"></progress >
+            </div>
+
+            <form action="islemyap.html" method="get" autocomplete="on" novalidate >   
+                <label for="adsoyad">Ad Soyad:</label>  
+                <input type="text" id="adsoyad" name="adsoyad"></br></br>   
+                <label for="eposta">e-Posta:</label>  
+                <input type="text" id="eposta" name="eposta"></br></br>   <input type="submit"> 
+            </form>
+
+            <form action="islem1.html" autocomplete="on">
+                <input formmethod="get" placeholder="Form Metodu get|post">
+                <input formnovalidate="formnovalidate" placeholder="Veri Tip Uyumu Kontrolsüz"></br>
+                <input type="email" id="eposta" name="eposta" autocomplete="on" placeholder="Otomatik açık"> 
+                <input type="date" id="tarihmin" name="tarihmin" min="2021-05-01">
+                <inputtype="number" id="aralik" name="aralik" min="1" max="5" placeholder="max">
+                <input type="password" pattern=".{6,}" title="Altı veya daha fazla" placeholder="daha fazla">
+                <input type="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" placeholder = "Şifre">
+                <input type="email" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" placeholder ="Eposta">
+                <input type="url" pattern="https?://.+" placeholder="http:// dâhil edin"> 
+                <input type="number" step="2" placeholder="Çift Sayı">
+                <input list="hazirliste"><datalist id="hazirliste">
+                    <option value="Öğretmen">
+                    <option value="Öğrenci">
+                    <option value="Veli">
+                </datalist>
+                <input type="submit" value="Gönder">
+                <input type="submit" formaction="islem2.html" value="Başka Gönder">
+            </form>
+
+</body>
+</html>
